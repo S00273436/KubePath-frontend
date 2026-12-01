@@ -1,0 +1,21 @@
+<main class="account-form">
+    <h1>Sign in</h1>
+    <p>Accounts are coming soon. This form is a preview.</p>
+
+    <form (submit)="submit($event)" (input)="submitted.set(false)">
+        <label class="form-label" for="account-email">Email address</label>
+        <input class="form-text-input" id="account-email" type="email" autocomplete="email" required />
+
+        <label class="form-label" for="account-password">Password</label>
+        <input class="form-text-input" id="account-password" type="password" autocomplete="current-password" required />
+
+        <button class="btn-primary" type="submit">Sign in</button>
+        <div role="status">
+            @if (submitted()) {
+            <p>Sign-in will be available when accounts launch.</p>
+            }
+        </div>
+    </form>
+
+    <p>New to KubePath? <a routerLink="/register">Create an account</a></p>
+</main>
