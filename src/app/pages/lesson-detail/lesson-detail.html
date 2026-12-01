@@ -1,0 +1,12 @@
+<main>
+  <a class="go-back-link" routerLink="/lessons">Back to lesson list</a>
+  @if (lesson(); as current) {
+    <h1>{{ current.title }}</h1>
+    <p>{{ current.description }}</p>
+    <h2>Introduction</h2>
+    <p>{{ current.introduction }}</p>
+  } @else {
+    <h1>Lesson unavailable</h1>
+    <p>Choose an available lesson from the lesson list.</p>
+  }
+</main>
