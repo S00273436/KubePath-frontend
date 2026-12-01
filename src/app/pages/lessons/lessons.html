@@ -1,0 +1,10 @@
+<main>
+  <h1>Lesson list</h1>
+  <ul class="lesson-list">
+    @for (lesson of lessons; track lesson.id) {
+      <li><app-lesson-card [lesson]="lesson" /></li>
+    } @empty {
+      <li>No lessons are available yet.</li>
+    }
+  </ul>
+</main>

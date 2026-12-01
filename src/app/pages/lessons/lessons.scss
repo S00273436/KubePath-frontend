@@ -1,0 +1,16 @@
+main {
+  max-inline-size: 70rem;
+  margin-inline: auto;
+  padding: 1.5rem 1rem;
+}
+
+.lesson-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  padding: 0;
+}
+
+.lesson-list > li {
+  list-style-type: '';
+}
