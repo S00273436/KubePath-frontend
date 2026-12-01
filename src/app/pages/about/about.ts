@@ -12,8 +12,6 @@ import { Component } from '@angular/core';
       max-inline-size: 72ch;
       margin-inline: auto;
       padding: 1.5rem 1rem;
-      color: #2d2d2d;
-      font-family: Inter, system-ui, sans-serif;
     }
   `,
 })
