@@ -1,0 +1,46 @@
+@let summary = lesson();
+<article>
+  <div class="lesson-icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+      stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+      @switch (summary.icon) {
+        @case ('cluster') {
+          <path d="M12 9v4M5 16v-3h14v3" />
+          <rect x="9" y="3" width="6" height="6" rx="1" />
+          <rect x="2" y="16" width="6" height="5" rx="1" />
+          <rect x="16" y="16" width="6" height="5" rx="1" />
+        }
+        @case ('pod') {
+          <path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z M4 7.5l8 4.5 8-4.5M12 12v9" />
+        }
+        @case ('deployment') {
+          <path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5" />
+        }
+        @case ('service') {
+          <path d="M8 12h8M17 7l4 5-4 5M7 7l-4 5 4 5" />
+        }
+      }
+    </svg>
+  </div>
+  <h2>{{ summary.title }}</h2>
+  <p>{{ summary.description }}</p>
+  <dl>
+    <div>
+      <dt>Level</dt>
+      <dd>{{ summary.level }}</dd>
+    </div>
+    <div>
+      <dt>Estimated time</dt>
+      <dd>{{ summary.durationMinutes }} min</dd>
+    </div>
+  </dl>
+  <a class="btn-primary start-link" [routerLink]="['/lessons', summary.id]"
+    [attr.aria-label]="'Lesson detail: ' + summary.title">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+      stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+      aria-hidden="true" focusable="false">
+      <path d="M13 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9l-6-6Zm0 0v6h6M9 13h6m-6 4h6" />
+    </svg>
+    Lesson detail
+  </a>
+</article>
