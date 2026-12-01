@@ -1,0 +1,31 @@
+.account-form {
+  max-inline-size: 30rem;
+  margin: 2rem auto;
+  padding: clamp(1rem, 5vw, 2rem);
+  border-radius: 8px;
+  background-color: var(--background-color);
+}
+
+h1 {
+  margin-block-start: 0;
+}
+
+form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.form-label {
+  margin-block-start: 0.5rem;
+}
+
+.btn-primary {
+  justify-self: start;
+  margin-block-start: 0.5rem;
+}
+
+@media (max-width: 32rem) {
+  .account-form {
+    margin-inline: 1rem;
+  }
+}
