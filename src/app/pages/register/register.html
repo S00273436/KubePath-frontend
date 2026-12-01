@@ -1,0 +1,30 @@
+<main class="account-form">
+  <h1>Create an account</h1>
+  <p>Accounts are coming soon. This form is a preview.</p>
+
+  <form (submit)="submit($event)" (input)="submitted.set(false)">
+    <label class="form-label" for="account-name">Name</label>
+    <input class="form-text-input" id="account-name" autocomplete="name" required />
+
+    <label class="form-label" for="account-email">Email address</label>
+    <input class="form-text-input" id="account-email" type="email" autocomplete="email" required />
+
+    <label class="form-label" for="account-password">Password</label>
+    <input
+      class="form-text-input"
+      id="account-password"
+      type="password"
+      autocomplete="new-password"
+      required
+    />
+
+    <button class="btn-primary" type="submit">Create account</button>
+    <div role="status">
+      @if (submitted()) {
+        <p>Registration will be available when accounts launch.</p>
+      }
+    </div>
+  </form>
+
+  <p>Already have an account? <a routerLink="/login">Sign in</a></p>
+</main>
