@@ -1,0 +1,32 @@
+footer {
+  border-block-start: 1px solid var(--border-color);
+  background-color: var(--background-color);
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 16px;
+  max-inline-size: 1320px;
+  margin-inline: auto;
+  padding: 8px 12px;
+}
+
+.footer-brand {
+  font-weight: 600;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  color: inherit;
+}
