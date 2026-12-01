@@ -1,0 +1,11 @@
+main {
+  max-inline-size: 72ch;
+  margin-inline: auto;
+  padding: clamp(2rem, 8vw, 5rem) 1rem;
+}
+
+.btn-primary {
+  display: inline-flex;
+  margin-block-start: 1rem;
+  text-decoration: none;
+}
