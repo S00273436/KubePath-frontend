@@ -1,10 +1,5 @@
 .navbar {
-  --primary-color: #5c5af3;
-  --text-color: #2d2d2d;
-
-  background-color: white;
-  color: var(--text-color);
-  font-family: Inter, system-ui, sans-serif;
+  background-color: var(--background-color);
   font-weight: 600;
   font-size: 16px;
   line-height: 120%;
@@ -60,22 +55,4 @@
 
 .btn-primary {
   margin-inline-start: auto;
-  background-color: var(--primary-color);
-  color: white;
-  border: none;
-  padding-inline: 24px;
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font: inherit;
-  min-block-size: 48px;
-  cursor: pointer;
-}
-
-.navbar-brand:focus-visible,
-.nav-link:focus-visible,
-.btn-primary:focus-visible {
-  outline: 2px solid var(--primary-color);
-  outline-offset: 2px;
 }
